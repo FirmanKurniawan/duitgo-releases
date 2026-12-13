@@ -16,12 +16,10 @@ Di PowerShell: `Get-FileHash .\nama-berkas -Algorithm SHA256`.
 APK Android ditandatangani kunci rilis DuitGo dengan sidik jari sertifikat SHA-256:
 `75ed8161a9eb1d4b78dec1465200ccd813e28585edea1c874ad5a43f0d6dcd9e`. Pembaruan hanya diterima bila kuncinya sama.
 
-## Status
+## Petunjuk pemasangan
 
-- Aplikasi ini **versi awal**. Sampai layanan API untuk aplikasi dibuka, aplikasi berjalan dalam **Mode Demo**
-  (data contoh, tidak memproses transaksi nyata).
-- Installer Windows **belum bertanda tangan kode**, jadi Windows SmartScreen akan menampilkan peringatan.
-- Android: izinkan "pasang dari sumber ini" untuk peramban atau pengelola berkas yang Anda pakai.
-- iPhone (iOS) belum tersedia.
+- **Windows:** jika SmartScreen menampilkan peringatan, pilih **Info lebih lanjut** lalu **Tetap jalankan**.
+- **Android:** saat diminta, izinkan pemasangan dari peramban atau pengelola berkas yang Anda pakai.
+- iPhone (iOS) menyusul.
 
 DuitGo tidak pernah meminta kata sandi, OTP, atau PIN di luar aplikasi dan situs resmi.
