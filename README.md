@@ -5,8 +5,8 @@ kode sumber tidak dipublikasikan. Situs resmi: https://duitgo.com
 
 | Platform | Berkas | Rilis |
 | --- | --- | --- |
-| Android (APK) | `duitgo-1.0.1-android.apk` | [android-v1.0.1](../../releases/tag/android-v1.0.1) |
-| Windows 10/11 x64 (installer) | `duitgo-0.1.1-windows-x64-setup.exe` | [windows-v0.1.1](../../releases/tag/windows-v0.1.1) |
+| Android (APK) | `duitgo-1.0.2-android.apk` | [android-v1.0.2](../../releases/tag/android-v1.0.2) |
+| Windows 10/11 x64 (installer) | `duitgo-0.1.2-windows-x64-setup.exe` | [windows-v0.1.2](../../releases/tag/windows-v0.1.2) |
 
 ## Periksa berkas sebelum memasang
 
